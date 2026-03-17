@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Sanskar Jain — Senior Full Stack Developer | IoT Platform Architect
+  </title>
+  <meta name="description"
+    content="Portfolio of Sanskar Jain — Senior Full Stack Developer specializing in IoT platforms, cloud-native architectures, and real-time data processing systems." />
+  <meta name="author" content="Sanskar Jain" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="noise-overlay"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">SJ<span class="dot">.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Stack</a>
+        <a href="#experience" class="nav-link">Work</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-cta">Let's Talk <span class="arrow">↗</span></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for remote opportunities
+      </div>
+
+      <h1 class="hero-name">
+        <span class="line-1">Sanskar</span>
+        <span class="line-2">Jain<span class="accent-dot">.</span></span>
+      </h1>
+
+      <div class="hero-tagline">
+        <span class="tagline-prefix">I build </span>
+        <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+      </div>
+
+      <p class="hero-description">
+        Senior Full Stack Developer crafting cloud-native IoT platforms that
+        process millions of data points from
+        <strong>5 Lakh+ connected devices</strong>. Turning raw sensor telemetry
+        into real business value.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-primary">View My Work <span class="btn-arrow">→</span></a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-val" data-count="3" data-suffix="+">0</div>
+          <div class="stat-lbl">Years Experience</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-val" data-count="5" data-suffix=" Lakh+">0</div>
+          <div class="stat-lbl">Devices Managed</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-val" data-count="15" data-suffix="+">0</div>
+          <div class="stat-lbl">Client Deployments</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">Turning IoT Data<br />Into Impact</h2>
+
+      <div class="about-grid">
+        <div class="about-code-panel reveal-left">
+          <div class="code-window">
+            <div class="code-titlebar">
+              <span class="code-dot red"></span>
+              <span class="code-dot yellow"></span>
+              <span class="code-dot green"></span>
+              <span class="code-filename">SanskarJain.java</span>
+            </div>
+            <pre class="code-body"><code><span class="c-kw">public class</span> <span class="c-cls">SanskarJain</span> <span class="c-br">{</span>
+ 
+  <span class="c-prop">String</span>   role         <span class="c-op">=</span> <span class="c-str">"Senior Full Stack Dev"</span><span class="c-op">;</span>
+  <span class="c-prop">int</span>      experience   <span class="c-op">=</span> <span class="c-num">3</span><span class="c-op">;</span>  <span class="c-cm">// years</span>
+  <span class="c-prop">int</span>      devices      <span class="c-op">=</span> <span class="c-num">5_00_000</span><span class="c-op">;</span>  <span class="c-cm">// 5 lakh</span>
+  <span class="c-prop">String</span>   passion      <span class="c-op">=</span> <span class="c-str">"Building at Scale"</span><span class="c-op">;</span>
+  <span class="c-prop">boolean</span>  available    <span class="c-op">=</span> <span class="c-kw">true</span><span class="c-op">;</span>
+ 
+  <span class="c-prop">String[]</span> stack <span class="c-op">= {</span>
+    <span class="c-str">"Java 21"</span><span class="c-op">,</span> <span class="c-str">"Spring Boot"</span><span class="c-op">,</span>
+    <span class="c-str">"Angular"</span><span class="c-op">,</span>  <span class="c-str">"AWS"</span><span class="c-op">,</span>
+    <span class="c-str">"MySQL"</span><span class="c-op">,</span>   <span class="c-str">"Redis"</span>
+  <span class="c-op">};</span>
+ 
+<span class="c-br">}</span></code></pre>
+          </div>
+          <div class="about-badges">
+            <div class="about-badge"><span>⚡</span> Real-time IoT Processing</div>
+            <div class="about-badge"><span>☁️</span> AWS Cloud Architecture</div>
+            <div class="about-badge"><span>🔒</span> Enterprise JWT / RBAC</div>
+            <div class="about-badge"><span>📊</span> Time-Series at Scale</div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3>Engineer. Architect.<br />Problem Solver.</h3>
+          <p>
+            Results-driven Full Stack Developer with
+            <strong>3+ years</strong> building production-grade IoT platforms
+            that handle real-world scale. From designing database schemas to
+            deploying cloud-native services on AWS — I own the entire stack.
+          </p>
+          <p>
+            My current work involves architecting a
+            <strong>Smart Water Meter Management System</strong> processing
+            5 Lakh+ daily readings into actionable billing and analytics for
+            utility companies. I've built custom ORMs, engineered complex
+            CTE-based queries, and implemented cursor-based pagination that
+            cut response times by <strong>70%</strong>.
+          </p>
+          <p>
+            Previously built and scaled an industrial fleet management
+            platform across
+            <strong>15+ client deployments</strong> — migrating a monolith to
+            microservices, boosting performance by 25% and slashing API
+            response times by 40%.
+          </p>
+          <div class="about-cta">
+            <a href="#experience" class="btn btn-primary">See My Work <span class="btn-arrow">→</span></a>
+            <a href="#contact" class="btn btn-ghost">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technologies I<br />Work With</h2>
+      <p class="section-sub reveal">
+        Battle-tested in production systems handling millions of requests
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal" style="--delay: 0.05s">
+          <div class="skill-card-top">
+            <span class="skill-icon">☕</span>
+            <h3>Backend Engineering</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Java 21</span><span class="tag">Spring Boot 3.x</span>
+            <span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span>
+            <span class="tag">Hibernate</span><span class="tag">REST APIs</span>
+            <span class="tag">Microservices</span><span class="tag">Lombok</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" style="--delay: 0.1s">
+          <div class="skill-card-top">
+            <span class="skill-icon">🎨</span>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Angular</span><span class="tag">TypeScript</span>
+            <span class="tag">JavaScript</span><span class="tag">HTML5</span>
+            <span class="tag">CSS3</span><span class="tag">HighCharts</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" style="--delay: 0.15s">
+          <div class="skill-card-top">
+            <span class="skill-icon">☁️</span>
+            <h3>Cloud &amp; AWS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">AWS TimeStream</span><span class="tag">Lambda</span>
+            <span class="tag">EC2</span><span class="tag">S3</span>
+            <span class="tag">Secrets Manager</span><span class="tag">SageMaker</span>
+            <span class="tag">Rekognition</span><span class="tag">CodeDeploy</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" style="--delay: 0.2s">
+          <div class="skill-card-top">
+            <span class="skill-icon">🗄️</span>
+            <h3>Databases &amp; Storage</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span><span class="tag">PostgreSQL</span>
+            <span class="tag">AWS TimeStream</span><span class="tag">Redis</span>
+            <span class="tag">DynamoDB</span><span class="tag">HikariCP</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" style="--delay: 0.25s">
+          <div class="skill-card-top">
+            <span class="skill-icon">🔧</span>
+            <h3>DevOps &amp; Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Bitbucket Pipelines</span><span class="tag">Git</span>
+            <span class="tag">Maven</span><span class="tag">Docker</span>
+            <span class="tag">Swagger / OpenAPI</span><span class="tag">Postman</span>
+            <span class="tag">JIRA</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" style="--delay: 0.3s">
+          <div class="skill-card-top">
+            <span class="skill-icon">🔌</span>
+            <h3>Integrations &amp; IoT</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Twilio SMS</span><span class="tag">SendGrid</span>
+            <span class="tag">Apache POI</span><span class="tag">iTextPDF</span>
+            <span class="tag">LoRaWAN</span><span class="tag">IoT Sensors</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">Professional<br />Experience</h2>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-date">APR 2024<br />— PRESENT</div>
+          </div>
+          <div class="tl-center">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Lead Backend Architect &amp; Full Stack Developer</div>
+                <div class="tl-company">Cognecto Private Limited · Remote</div>
+              </div>
+              <span class="tl-badge current">Current</span>
+            </div>
+            <div class="project-block">
+              <div class="project-header">
+                <span class="project-emoji">🌊</span>
+                <div>
+                  <div class="project-title">Smart Water Meter Management Platform</div>
+                  <div class="project-meta">Multi-Tenant IoT SaaS · 5 Lakh+ Connected Devices · 1.5M+ Monthly Data
+                    Points</div>
+                </div>
+              </div>
+              <p class="project-desc">
+                Architected a comprehensive IoT platform enabling utility
+                companies to remotely monitor, manage, and bill smart water
+                meters with real-time telemetry ingestion and advanced analytics.
+              </p>
+              <ul class="achievements">
+                <li>Designed and built a scalable backend architecture using <strong>Java 21 &amp; Spring Boot
+                    3.3.4</strong> to support enterprise-grade IoT operations</li>
+                <li>Built a <strong>custom AWS TimeStream ORM</strong> using Java Reflection API for type-safe,
+                  model-driven time-series queries</li>
+                <li>Engineered complex <strong>CTE-based analytical queries</strong> (daily/cumulative consumption,
+                  site-wise aggregation) with timezone-aware date handling</li>
+                <li>Implemented <strong>cursor-based pagination</strong> with Base64-encoded tokens, cutting response
+                  times by <strong>70%</strong> on 1M+ record datasets</li>
+                <li>Designed <strong>configurable slab-based billing engine</strong> with automated monthly bill
+                  generation and approval workflows</li>
+                <li>Built household-meter lifecycle management with IMEI history tracking, S3 document storage, and
+                  meter replacement workflows</li>
+                <li>Implemented enterprise <strong>JWT auth + RBAC</strong> with module-level permissions, CSRF
+                  protection, and IP audit logging</li>
+              </ul>
+              <div class="metrics-row">
+                <div class="metric-chip">
+                  <div class="metric-val">5 Lakh+</div>
+                  <div class="metric-lbl">Meters / Deployment</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="metric-val">70%</div>
+                  <div class="metric-lbl">Faster Responses</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="metric-val">40%</div>
+                  <div class="metric-lbl">Less Manual Work</div>
+                </div>
+              </div>
+              <div class="tech-pills">
+                <span>Java 21</span><span>Spring Boot 3.3</span><span>Angular</span>
+                <span>MySQL</span><span>PostgreSQL</span><span>AWS TimeStream</span>
+                <span>Lambda</span><span>S3</span><span>Redis</span><span>JWT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-date">OCT 2022<br />— MAR 2024</div>
+          </div>
+          <div class="tl-center">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Full Stack Developer</div>
+                <div class="tl-company">Cognecto Private Limited · Remote</div>
+              </div>
+            </div>
+            <div class="project-block">
+              <div class="project-header">
+                <span class="project-emoji">🚛</span>
+                <div>
+                  <div class="project-title">Fleet Management &amp; Vehicle Tracking Platform</div>
+                  <div class="project-meta">Industrial IoT · Real-Time GPS · 15+ Client Deployments</div>
+                </div>
+              </div>
+              <p class="project-desc">
+                Built and scaled an industrial vehicle tracking platform for
+                heavy equipment monitoring with real-time telemetry processing
+                across geographically distributed deployment sites.
+              </p>
+              <ul class="achievements">
+                <li>Developed <strong>real-time vehicle dashboard</strong> with speed, fuel, distance analytics and
+                  interactive maps</li>
+                <li>Migrated monolith to <strong>microservices</strong>, boosting performance by <strong>25%</strong>
+                  and cutting API response time by <strong>40%</strong></li>
+                <li>Created <strong>KML-based map-to-road algorithm</strong> for optimized route plotting — <strong>35%
+                    improvement</strong> in trip accuracy</li>
+                <li>Built live monitoring with real-time charts for engine diagnostics using WebSocket streams</li>
+                <li>Integrated <strong>video processing pipeline</strong> with AWS SageMaker for vehicle camera analysis
+                </li>
+                <li>Redesigned <strong>10+ pages</strong> with HighCharts visualizations, improving user satisfaction by
+                  <strong>30%</strong>
+                </li>
+              </ul>
+              <div class="metrics-row">
+                <div class="metric-chip">
+                  <div class="metric-val">25%</div>
+                  <div class="metric-lbl">Performance Boost</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="metric-val">40%</div>
+                  <div class="metric-lbl">Faster APIs</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="metric-val">35%</div>
+                  <div class="metric-lbl">Trip Accuracy</div>
+                </div>
+              </div>
+              <div class="tech-pills">
+                <span>Java</span><span>Spring Boot</span><span>Angular</span><span>TypeScript</span>
+                <span>MySQL</span><span>AWS EC2</span><span>S3</span><span>SageMaker</span><span>Redis</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-date">JUL 2022<br />— SEP 2022</div>
+          </div>
+          <div class="tl-center">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Backend Developer Intern</div>
+                <div class="tl-company">Sronriyn Technology · Indore, India</div>
+              </div>
+              <span class="tl-badge intern">Internship</span>
+            </div>
+            <div class="project-block">
+              <div class="project-header">
+                <span class="project-emoji">📋</span>
+                <div>
+                  <div class="project-title">Attendance Management System</div>
+                  <div class="project-meta">Enterprise Backend · JWT Auth · REST APIs</div>
+                </div>
+              </div>
+              <ul class="achievements">
+                <li>Built scalable employee attendance tracking with leave management using Spring Boot</li>
+                <li>Implemented JWT-based authentication and role-based API security</li>
+                <li>Created comprehensive API documentation using Swagger / OpenAPI</li>
+              </ul>
+              <div class="tech-pills">
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>Swagger</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Academic &amp;<br />Hobby Projects</h2>
+      <p class="section-sub reveal">Where curiosity meets code</p>
+
+      <div class="projects-grid">
+        <div class="proj-card reveal" style="--delay: 0.05s">
+          <div class="proj-icon-wrap" style="background: linear-gradient(135deg, #1a1f3a, #2d1b69)">
+            <span class="proj-icon">🤖</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-type">Academic Project</span>
+            <h3>Drone Building</h3>
+            <p>Built a custom quadcopter with brushless DC motors, HC-05 Bluetooth sensor for remote control, and a
+              custom flight controller for stable aerial operation.</p>
+            <div class="proj-tags">
+              <span>Quadcopter</span><span>HC-05</span><span>BLDC Motors</span><span>Flight Controller</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay: 0.15s">
+          <div class="proj-icon-wrap" style="background: linear-gradient(135deg, #0d2137, #1a4a3a)">
+            <span class="proj-icon">👁️</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-type">Academic Project</span>
+            <h3>Diabetic Retinopathy Detection</h3>
+            <p>Web-based ML application for early detection of diabetic retinopathy through retinal image analysis, with
+              treatment recommendations and prevention strategies.</p>
+            <div class="proj-tags">
+              <span>Machine Learning</span><span>Web App</span><span>Image Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" style="--delay: 0.25s">
+          <div class="proj-icon-wrap" style="background: linear-gradient(135deg, #2a1a0e, #3d2414)">
+            <span class="proj-icon">🧴</span>
+          </div>
+          <div class="proj-body">
+            <span class="proj-type">Academic Project</span>
+            <h3>Automatic Hand Sanitizer</h3>
+            <p>Contactless hand sanitizer dispenser using proximity sensor and transistor TIP32 circuit, designed for
+              high-traffic areas during COVID-19.</p>
+            <div class="proj-tags">
+              <span>IoT</span><span>Proximity Sensor</span><span>TIP32 Circuit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Build Something<br />Together</h2>
+      <p class="section-sub reveal">Open to remote opportunities · Available with 30 days notice</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's Connect</h3>
+          <p>
+            I'm exploring opportunities where I can leverage my experience in
+            IoT platform development, cloud architecture, and scalable backend
+            systems. Full-time role, freelance project, or just a technical
+            chat — I'd love to hear from you.
+          </p>
+          <div class="social-label">Connect on Social</div>
+          <div class="social-btns">
+            <a href="mailto:sanskarjain.dev@gmail.com" class="social-btn email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <polyline points="2,4 12,13 22,4" />
+              </svg>
+              <span>Gmail</span>
+            </a>
+            <a href="tel:+917089216549" class="social-btn phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sanskarjain0301/" target="_blank" rel="noopener"
+              class="social-btn linkedin">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/SanskarWC/smart-meter-management-system" target="_blank" rel="noopener"
+              class="social-btn github">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" action="https://formspree.io/f/mdawdpoq">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Your Name</label>
+                <input type="text" id="fname" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="femail">Your Email</label>
+                <input type="email" id="femail" name="email" placeholder="Your email address" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" name="subject" placeholder="Job Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" name="message" placeholder="Tell me about the opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              Send Message <span class="btn-arrow">→</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✓ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">SJ<span class="dot">.</span></div>
+      <p class="footer-copy">© 2025 Sanskar Jain — Built with clean code &amp; caffeine ☕</p>
+      <div class="footer-socials">
+        <a href="mailto:sanskarjain.dev@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <polyline points="2,4 12,13 22,4" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sanskarjain0301/" target="_blank" rel="noopener" aria-label="LinkedIn"
+          title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/SanskarWC/smart-meter-management-system" target="_blank" rel="noopener"
+          aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
